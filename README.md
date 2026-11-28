@@ -92,7 +92,7 @@ Players will encounter various hostile creatures during exploration:
 - Rat
 - Snake
 - Bat
-
+- Other
 ---
 
 ## Maps and Locations
